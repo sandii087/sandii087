@@ -26,7 +26,7 @@ I build software end to end: Python and Node backends, React and Next.js fronten
 | Project | Summary | Links |
 |---|---|---|
 | **Sandy Mac AI Assistant** | Local Electron menu-bar agent that parses natural language into typed, allowlisted macOS actions with a no-shell rule and a five-step cap. 5/5 parser tests pass. | [Case study](https://sandeep-ai-portfolio.vercel.app/projects/sandy-mac-ai-assistant) · source on request |
-| **PhysioMotion AI** | 3D anatomy learning app with an interactive movement library, 16 validated allowlisted viewer tools and a streaming AI study partner. Educational draft content, not clinical. | [Live app](https://physiomotion-ai-nine.vercel.app) · [Case study](https://sandeep-ai-portfolio.vercel.app/projects/physiomotion-ai) |
+| **PhysioMotion AI** | 3D anatomy learning app with an interactive movement library, 16 validated allowlisted viewer tools and a streaming AI study partner. Educational draft content, not clinical. | [Live app](https://physiomotion-ai-nine.vercel.app) · [Repository](https://github.com/sandii087/PhysioMotion-AI) · [Case study](https://sandeep-ai-portfolio.vercel.app/projects/physiomotion-ai) |
 | **DevHub AI** | Developer collaboration workspace: organizations, roles, tasks, discussions, OIDC sessions, signed GitHub webhooks and opt-in AI drafting with bounded output. | [Live app](https://devhub-ai-z6gw.onrender.com) · [Repository](https://github.com/sandii087/devhub-ai) |
 | **AI Portfolio** | This portfolio: interactive 3D hero, rotating technology sphere, AI assistant (Gemini with local fallback) and a deterministic Agent Evaluation Lab. | [Live](https://sandeep-ai-portfolio.vercel.app) · [Repository](https://github.com/sandii087/AI-Portfolio) |
 
