@@ -2,51 +2,66 @@
 
 # Sandeep Yadav
 
-**AI Evaluator | AI Quality Assurance | Agentic AI | Full-Stack AI Engineer**
+**Software Engineer & Applied AI Developer**
 
-I evaluate intelligent systems, investigate failures, and build reliable AI-powered applications.
+Full-stack engineering · AI agents · Developer tooling · AI evaluation
 
-[Live portfolio](https://sandeep-ai-portfolio.vercel.app) · [Résumé (PDF)](https://sandeep-ai-portfolio.vercel.app/resume/AI_Evaluator_Resume.pdf) · [GitHub](https://github.com/sandii087) · [LinkedIn](https://www.linkedin.com/in/sandeep-yadav-321414229) · keeponn87@gmail.com
+[Portfolio](https://sandeep-ai-portfolio.vercel.app) · [Official Résumé (PDF)](https://sandeep-ai-portfolio.vercel.app/resume/Sandeep_Yadav_Software_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/sandeep-yadav-321414229) · [Email](mailto:keeponn87@gmail.com)
 
 </div>
 
 ---
 
-## Focus
+## About
 
-- Rubric-based AI evaluation and evidence-supported quality review
-- Agent and tool-boundary evaluation, including deterministic verdicts and unsafe-action detection
-- Full-stack AI engineering: Next.js, TypeScript, FastAPI, React, Electron
-- Hindi/Hinglish language, script, and locale quality review
+I build software end to end: Python and Node backends, React and Next.js frontends, REST APIs, relational databases and AI agent workflows. My work is evidence-first — I write tests, verify tool execution and check what an agent actually did against what it claimed.
 
-## Featured work
+- **Full-stack development** — FastAPI / Express services, React interfaces, PostgreSQL schemas
+- **Applied AI & agents** — tool calling, bounded agent workflows, opt-in AI features
+- **AI evaluation & QA** — rubric-based review, hallucination detection, regression testing
+- **Open to** Software Engineer · Applied AI · AI Agent · Forward Deployed · Full-Stack AI roles
 
-| Project | What is verified |
+## Featured projects
+
+| Project | Summary | Links |
+|---|---|---|
+| **Sandy Mac AI Assistant** | Local Electron menu-bar agent that parses natural language into typed, allowlisted macOS actions with a no-shell rule and a five-step cap. 5/5 parser tests pass. | [Case study](https://sandeep-ai-portfolio.vercel.app/projects/sandy-mac-ai-assistant) · source on request |
+| **PhysioMotion AI** | 3D anatomy learning app with an interactive movement library, 16 validated allowlisted viewer tools and a streaming AI study partner. Educational draft content, not clinical. | [Live app](https://physiomotion-ai-nine.vercel.app) · [Case study](https://sandeep-ai-portfolio.vercel.app/projects/physiomotion-ai) |
+| **DevHub AI** | Developer collaboration workspace: organizations, roles, tasks, discussions, OIDC sessions, signed GitHub webhooks and opt-in AI drafting with bounded output. | [Live app](https://devhub-ai-z6gw.onrender.com) · [Repository](https://github.com/sandii087/devhub-ai) |
+| **AI Portfolio** | This portfolio: interactive 3D hero, rotating technology sphere, AI assistant (Gemini with local fallback) and a deterministic Agent Evaluation Lab. | [Live](https://sandeep-ai-portfolio.vercel.app) · [Repository](https://github.com/sandii087/AI-Portfolio) |
+
+## Technical skills
+
+| Area | Technologies |
 |---|---|
-| [PhysioMotion AI](https://sandeep-ai-portfolio.vercel.app/projects/physiomotion-ai) | 3D anatomy learning app with 16 validated, allowlisted viewer tools and a streaming AI study partner. Source is private; [live app](https://physiomotion-ai-nine.vercel.app). Educational draft content — not clinically validated. |
-| [DevHub AI](https://github.com/sandii087/devhub-ai) | Public repository. Developer workspace with organizations, roles, tasks, discussions, OIDC sessions, signed GitHub webhooks, and opt-in AI drafting via the Responses API. |
-| [Sandy Mac AI Assistant](https://sandeep-ai-portfolio.vercel.app/projects/sandy-mac-ai-assistant) | Local Electron 45 menu-bar prototype: typed, allowlisted command plans, no-shell rule, max five steps, and 5/5 passing parser tests. No public repository; source on request. |
+| Languages | Python · JavaScript · TypeScript · SQL · HTML · CSS |
+| Frontend | React · Next.js · Tailwind CSS · Three.js · React Three Fiber · Framer Motion |
+| Backend | FastAPI · Node.js · Express · REST APIs · SQLAlchemy |
+| Databases | PostgreSQL · SQLite |
+| AI & agents | AI Agents · Tool Calling · Agent Workflows · Prompt Engineering · AI Evaluation |
+| Testing & QA | Playwright · pytest · Vitest · Unit & API testing · Debugging |
+| Cloud & tooling | Vercel · Render · Docker · GitHub Actions · Git · GitHub · VS Code · Postman · OpenCode · Electron · npm |
 
-## Evaluation experience
+## Experience & training
 
-Remote contract evaluation and technical review work in 2026:
+**Mercor** — AI Evaluation & Technical Review (remote contract, 2026)
 
-- **Project Pyramid** — 230+ Hindi/Hinglish language-evaluation tasks (language, script, locale fit, annotation quality).
-- **Project Goldfish** — interactive widget testing across Math, Finance, Engineering and Physics.
-- **Project Odin** — backend record-ownership review with a six-case, evidence-backed assessment.
-- **Project Dawn** — reviewer onboarding and qualification only.
-
-These were evaluation assignments, not software products I developed. No confidential task content or proprietary rubrics are published.
-
-## Certification
-
-**Introduction to Agents** — Certificate of Recognition, Mercor · December 17, 2026 ·
-ID `MRC-2026-RPXCAHYD` · [verify](https://work.mercor.com/learn/verify/MRC-2026-RPXCAHYD)
+Contract evaluation and technical review across language/annotation quality, interactive widget testing, backend record-ownership review and reviewer onboarding. These were evaluation assignments, not software products I developed; no confidential task content or proprietary rubrics are published.
 
 ## Education
 
-B.Tech in Information Technology — Ajay Kumar Garg Engineering College, Ghaziabad · 2021–2025 · CGPA 7.17/10
+**B.Tech in Information Technology** — Ajay Kumar Garg Engineering College, Ghaziabad · 2021–2025 · CGPA 7.17/10
+
+## Verified credentials
+
+Introduction to Agents (Mercor, `MRC-2026-RPXCAHYD`) · OpenAI Academy: Agents and Workflows, Apply AI at Work, Applied AI Foundations, AI Foundations · IBM: Databases and SQL for Data Science with Python
+
+See all six with verification links on the [portfolio credentials section](https://sandeep-ai-portfolio.vercel.app/#credentials).
 
 ---
 
-*This profile presents only verified information. See the [portfolio](https://sandeep-ai-portfolio.vercel.app) for case studies and the interactive Agent Evaluation Lab.*
+<div align="center">
+
+*Only verified information is presented here. Case studies, the interactive Evaluation Lab and the AI assistant are on the [portfolio](https://sandeep-ai-portfolio.vercel.app).*
+
+</div>
